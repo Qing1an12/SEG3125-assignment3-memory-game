@@ -8,6 +8,14 @@ function EndScreen({ goHome, theme }) {
   return (
     <div className="end-screen">
 
+      {/* --- FLOATING STARS --- */}
+      <img src="/star.png" alt="star" className="floating-star star-l1" />
+      <img src="/star.png" alt="star" className="floating-star star-l2" />
+      
+      <img src="/star.png" alt="star" className="floating-star star-r1" />
+      <img src="/star.png" alt="star" className="floating-star star-r2" />
+      {/* ---------------------- */}
+
       {/* --- SCROLLING SIDEBARS --- */}
       <div className="scroll-sidebar left-bar">
         <div className="scroll-track scroll-up">

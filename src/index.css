@@ -147,6 +147,25 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   100% { transform: translateY(0); }
 }
 
+/* --- FLOATING STARS (Main & End Screen) --- */
+.floating-star {
+  position: fixed; 
+  width: 15vw; 
+  min-width: 100px;
+  height: auto; 
+  object-fit: contain;
+  z-index: 0; 
+  pointer-events: none; 
+}
+
+/* Left side stars*/
+.star-l1 { top: 10%; left: 9vw; transform: rotate(15deg); }
+.star-l2 { bottom: 10%; left: 9vw; transform: rotate(-20deg); }
+
+/* Right side stars*/
+.star-r1 { top: 15%; right: 9vw; transform: rotate(-15deg); }
+.star-r2 { bottom: 15%; right: 9vw; transform: rotate(25deg); }
+
 .header-container {
   position: relative;
   display: grid;
